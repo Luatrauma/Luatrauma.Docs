@@ -24,17 +24,12 @@ Required Changes:
  
 In addition to the changes under `In-Memory Scripts`, you will need to do the following: 
 
-1. Download a fresh set of [Luatrauma reference dlls](https://github.com/MapleWheels/LuaCsForBarotrauma/releases/download/latest/luacsforbarotrauma_refs.zip) and place them in the `/Refs/` folder of your project.
-2. Add the following NuGet package references to your `Build.props` file (inside the `<Project></Project>` elements, separate from the `PropertyGroup`):
-```xml
-<ItemGroup>
-  <PackageReference Include="LightInject" Version="6.6.4" />
-  <PackageReference Include="OneOf" Version="3.0.271" />
-  <PackageReference Include="FluentResults" Version="3.16.0" />
-</ItemGroup>
-```
+#### **Option A**:
+
+Modify your `build.props` file to include the NuGet packages listed in the [LuaCsTemplate](https://github.com/Luatrauma/LuaCsModTemplate/blob/master/Build.props). Reference dlls are no longer used, nor provided.
 
 #### **Option B**:
+
 Migrate your project over to the [new template](setup-assembly-csharp.md), which is already setup for the new update.
 
 ---
