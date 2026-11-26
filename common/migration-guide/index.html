@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -527,6 +527,17 @@
   
     <nav class="md-nav" aria-label="C# Mods (Binary Assembly)">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Option A:
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#option-b" class="md-nav__link">
@@ -1120,6 +1131,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#option-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Option A:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#option-b" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1183,16 +1205,8 @@
 <hr />
 <h3 id="c-mods-binary-assembly">C# Mods (Binary Assembly)</h3>
 <p>In addition to the changes under <code>In-Memory Scripts</code>, you will need to do the following: </p>
-<ol>
-<li>Download a fresh set of <a href="https://github.com/MapleWheels/LuaCsForBarotrauma/releases/download/latest/luacsforbarotrauma_refs.zip">Luatrauma reference dlls</a> and place them in the <code>/Refs/</code> folder of your project.</li>
-<li>Add the following NuGet package references to your <code>Build.props</code> file (inside the <code>&lt;Project&gt;&lt;/Project&gt;</code> elements, separate from the <code>PropertyGroup</code>):
-<div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">&lt;ItemGroup&gt;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">&lt;PackageReference</span><span class="w"> </span><span class="na">Include=</span><span class="s">&quot;LightInject&quot;</span><span class="w"> </span><span class="na">Version=</span><span class="s">&quot;6.6.4&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nt">&lt;PackageReference</span><span class="w"> </span><span class="na">Include=</span><span class="s">&quot;OneOf&quot;</span><span class="w"> </span><span class="na">Version=</span><span class="s">&quot;3.0.271&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">&lt;PackageReference</span><span class="w"> </span><span class="na">Include=</span><span class="s">&quot;FluentResults&quot;</span><span class="w"> </span><span class="na">Version=</span><span class="s">&quot;3.16.0&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nt">&lt;/ItemGroup&gt;</span>
-</span></code></pre></div></li>
-</ol>
+<h4 id="option-a"><strong>Option A</strong>:</h4>
+<p>Modify your <code>build.props</code> file to include the NuGet packages listed in the <a href="https://github.com/Luatrauma/LuaCsModTemplate/blob/master/Build.props">LuaCsTemplate</a>. Reference dlls are no longer used, nor provided.</p>
 <h4 id="option-b"><strong>Option B</strong>:</h4>
 <p>Migrate your project over to the <a href="setup-assembly-csharp.md">new template</a>, which is already setup for the new update.</p>
 <hr />
@@ -1261,10 +1275,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
