@@ -115,7 +115,7 @@ function onValueChanged(cfg)
 end
 
 local success, myPackage = trygetpackage("SamplePackage")
-local success2, var = ConfigService.TryGetConfig(SettingBase.Bool, myPackage, "Sample")
+local success2, var = ConfigService.TryGetConfig(SettingBase.Boolean, myPackage, "Sample")
 
 if success2 then
     var.OnValueChanged.add(onValueChanged)
@@ -172,7 +172,7 @@ function onValueChanged(cfg)
 end
 
 local success, myPackage = trygetpackage("SamplePackage")
-local success2, var = ConfigService.TryGetConfig(SettingBase.Bool, myPackage, "Sample")
+local success2, var = ConfigService.TryGetConfig(SettingBase.Boolean, myPackage, "Sample")
 
 if success2 then
     var.OnValueChanged.add(onValueChanged)
@@ -216,7 +216,7 @@ function onValueChanged(cfg)
 end
 
 local success, myPackage = trygetpackage("SamplePackage")
-local success2, var = ConfigService.TryGetConfig(SettingBase.Bool, myPackage, "Sample")
+local success2, var = ConfigService.TryGetConfig(SettingBase.Boolean, myPackage, "Sample")
 
 if success2 then
     var.OnValueChanged.add(onValueChanged)
